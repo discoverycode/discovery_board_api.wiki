@@ -2,7 +2,8 @@
 
 ## Control the movement of your robot
 
-The movement API provides six simple methods of controlling the robots movement. 
+The movement API provides six simple methods of controlling the robots movement.
+ 
 **robot.forward**
 
 **robot.left**
