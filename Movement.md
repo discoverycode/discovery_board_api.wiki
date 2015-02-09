@@ -7,6 +7,7 @@ The movement API provides six simple methods of controlling the robots movement.
 **Move Forward**
 
 _robot.forward()_
+
 This will move the robot forward at 100% speed and continue until you run _robot.stop()_
 
 _robot.forward(speed)_
