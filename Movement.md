@@ -5,6 +5,8 @@
 The movement API provides six simple methods of controlling the robots movement.
  
 **Move Forward**
-_robot.forward()_\n
-_robot.forward(speed)_\n
+_robot.forward()_
+
+_robot.forward(speed)_
+
 _robot.forward(speed, time)_
