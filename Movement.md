@@ -20,8 +20,13 @@ _robot.forward(speed, time)_
 ## API Methods
 
 _move(speed_left=0, speed_right=0, time=None)_
+
 _forward(speed=100, time=None)_
+
 _backward(speed=100, time=None)_
+
 _left(speed=100, time=None)_
+
 _right(speed=100, time=None)_
+
 _stop()_
