@@ -18,9 +18,9 @@ _robot.forward(speed, time)_
 * This function is synchronous and will only move to the next line of code after the amount of time specified in the _time_ parameter. When this function exits the robot will also be stopped so there is no need to do this manually. However this function is blocking so it is recommended you use threads when calling it. This function can handle a SIGTERM signal and will clean-up and stop the robot.
 
 ## The API
-import discovery_bot
 
-robot = discovery_bot.Movement()
+    import discovery_bot
+    robot = discovery_bot.Movement()
 
 _robot.move(speed_left=0, speed_right=0, time=None)_
 
