@@ -14,3 +14,8 @@ http://images.discoverykit.org/DiscoveryBot/development/
 ## API Information
 
 [Movement](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
+[Camera](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
+[Servo](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
+[Ultrasound](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
+[LineSensor](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
+[GPIO](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
