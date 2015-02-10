@@ -10,7 +10,8 @@ This applies to all functions in the movement API.
 
     robot.forward()
 
-* This will move the robot forward at 100% speed and continue until you run _robot.stop()_. This method is asynchronous and will move on to the next line of code immediately. *
+* This will move the robot forward at 100% speed and continue until you run _robot.stop()_. This method is asynchronous and will move on to the next line of code immediately.
+
 
     robot.forward(speed)
 
