@@ -26,14 +26,14 @@ Create an instance of the movement class
 
 Class methods that can be called from the class
 
-    _robot.move(speed_left=0, speed_right=0, time=None)_
+    robot.move(speed_left=0, speed_right=0, time=None)
 
-    _robot.forward(speed=100, time=None)_
+    robot.forward(speed=100, time=None)
 
-    _robot.backward(speed=100, time=None)_
+    robot.backward(speed=100, time=None)
 
-    _robot.left(speed=100, time=None)_
+    robot.left(speed=100, time=None)
 
-    _robot.right(speed=100, time=None)_
+    robot.right(speed=100, time=None)
 
-    _robot.stop()_
+    robot.stop()
