@@ -10,3 +10,7 @@ http://images.discoverykit.org/DiscoveryBot/stable/
 If you want the bleeding edge and latest features you can try the development image, however we cannot guarantee that it will work.
 
 http://images.discoverykit.org/DiscoveryBot/development/
+
+## API Information
+
+Movement
