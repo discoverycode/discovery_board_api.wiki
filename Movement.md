@@ -4,7 +4,9 @@
 
 The movement API provides six simple methods of controlling the robots movement. The operation of the functions will depends on the parameters provided. The examples below will show you how different parameters will influence the operation of the API.
  
-**Move Forward**
+**Function Format**
+
+This applies to all functions in the movement API.
 
 _robot.forward()_
 * This will move the robot forward at 100% speed and continue until you run _robot.stop()_. This method is asynchronous and will move on to the next line of code immediately.  
@@ -14,3 +16,12 @@ _robot.forward(speed)_
 
 _robot.forward(speed, time)_
 * This function is synchronous and will only move to the next line of code after the amount of time specified in the _time_ parameter. When this function exits the robot will also be stopped so there is no need to do this manually. However this function is blocking so it is recommended you use threads when calling it. This function can handle a SIGTERM signal and will clean-up and stop the robot.
+
+## API Methods
+
+_move(speed_left=0, speed_right=0, time=None)_
+_forward(speed=100, time=None)_
+_backward(speed=100, time=None)_
+_left(speed=100, time=None)_
+_right(speed=100, time=None)_
+_stop()_
