@@ -20,10 +20,12 @@ _robot.forward(speed, time)_
 ## The API
 
 Create an instance of the movement class
+
     import discovery_bot
     robot = discovery_bot.Movement()
 
 Class methods that can be called from the class
+
     _robot.move(speed_left=0, speed_right=0, time=None)_
 
     _robot.forward(speed=100, time=None)_
