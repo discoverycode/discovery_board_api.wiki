@@ -13,4 +13,4 @@ http://images.discoverykit.org/DiscoveryBot/development/
 
 ## API Information
 
-Movement
+[Movement](https://github.com/discoverycode/discovery_board_api/wiki/Movement)
